@@ -24,8 +24,8 @@ Genomas completos de *Human betaherpesvirus 5* obtenidos de NCBI Virus (acceso: 
 | NC_006273.2 | Merlin (referencia RefSeq) | 235,646 |
 | PZ137009.1 | Towne | 232,182 |
 | LC846339.1 | 20026 | 235,700 |
-| PQ851841.1 | B-178 | — |
-| PQ851842.1 | B-192 | — |
+| PQ851841.1 | B-178 | 233,855 |
+| PQ851842.1 | B-192 | 233,822 |
 
 La cepa PZ747435.1 (EM1A, 232,285 pb) se descargó inicialmente pero se excluyó del análisis por carecer de anotación para la región codificante de UL54.
 
