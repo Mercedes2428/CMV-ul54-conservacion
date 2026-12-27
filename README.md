@@ -1,9 +1,13 @@
 # Conservación del gen UL54 en citomegalovirus humano (HHV-5)
 
+> **Nota:** Proyecto personal de aprendizaje, realizado como práctica
+> de análisis bioinformático. Los resultados tienen fines formativos
+> y no constituyen un estudio validado.
+
 Análisis de conservación de secuencia del gen UL54 (subunidad catalítica de la ADN polimerasa viral) en cepas de *Human betaherpesvirus 5*, con el fin de identificar regiones invariables candidatas a diana antiviral.
 
-**Autora:** Mercedes Estefany Rosario Rosario
-**Fecha:** diciembre 2026
+**Autora:** Mercedes Rosario
+**Fecha:** Diciembre 2026
 
 ---
 
